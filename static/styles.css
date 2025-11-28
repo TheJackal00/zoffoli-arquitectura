@@ -1,0 +1,916 @@
+/* Estilos personalizados para Zoffoli Arquitectura */
+
+/* Variables de colores basadas en el logo FSZ */
+:root {
+    --primary-color: #ffffff;     /* Blanco */
+    --secondary-color: #F4D03F;   /* Dorado claro como el logo */
+    --accent-color: #000000;      /* Negro del logo */
+    --light-beige: #FDF6E3;      /* Dorado muy claro */
+    --dark-gray: #1a1a1a;        /* Negro suave */
+    --gold-light: #FDF6E3;       /* Dorado muy claro */
+    --gold-dark: #E6C547;        /* Dorado medio */
+    --cream: #FFFEF7;            /* Crema dorado muy suave */
+}
+
+/* Estilos generales - Fuente universal */
+body, html, * {
+    font-family: 'Playfair Display', serif !important;
+    line-height: 1.6;
+}
+
+body {
+    font-weight: 400;
+}
+
+/* Forzar Playfair Display en todo el sitio - Excluyendo iconos */
+*:not(i[class*="fa"]):not(.fa):not(.fas):not(.far):not(.fab):not(.fal):not(.fad) {
+    font-family: 'Playfair Display', serif !important;
+}
+
+/* Fuerza absoluta para iconos - versión más agresiva */
+i[class*="fa"] {
+    font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands" !important;
+    font-style: normal !important;
+}
+
+i.fab {
+    font-family: "Font Awesome 6 Brands" !important;
+    font-weight: 400 !important;
+}
+
+i.fas {
+    font-family: "Font Awesome 6 Free" !important;
+    font-weight: 900 !important;
+}
+
+/* Asegurar que los iconos de Font Awesome mantengan su fuente original */
+/* Iconos sólidos y regulares */
+i.fas, i.far, i.fal, i.fad, 
+.fas, .far, .fal, .fad,
+i[class*="fa-"]:not(.fab) {
+    font-family: "Font Awesome 6 Free" !important;
+    font-style: normal !important;
+    font-weight: 900 !important;
+    display: inline-block !important;
+    font-variant: normal !important;
+    text-rendering: auto !important;
+    -webkit-font-smoothing: antialiased !important;
+}
+
+/* Iconos de marcas */
+i.fab, .fab,
+i[class*="fa-facebook"], i[class*="fa-instagram"], i[class*="fa-linkedin"] {
+    font-family: "Font Awesome 6 Brands" !important;
+    font-style: normal !important;
+    font-weight: 400 !important;
+    display: inline-block !important;
+    font-variant: normal !important;
+    text-rendering: auto !important;
+    -webkit-font-smoothing: antialiased !important;
+}
+
+/* Iconos específicos que aparecen en servicios y contacto */
+.fa-home, .fa-building, .fa-tools, .fa-cube, .fa-check,
+.fa-map-marker-alt, .fa-phone, .fa-envelope, .fa-clock {
+    font-family: "Font Awesome 6 Free" !important;
+}
+
+/* Iconos de marcas/brands para redes sociales */
+.fab, i.fab, 
+.fa-facebook-f, .fa-instagram, .fa-linkedin-in {
+    font-family: "Font Awesome 6 Brands" !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    display: inline-block !important;
+}
+
+/* Asegurar Playfair Display en todos los elementos de Bootstrap */
+.container, .container-fluid, .row, .col, 
+.btn, .card, .nav, .navbar, .form-control, .form-label,
+.modal-body, .modal-header, .modal-footer,
+p, span, div, a, ul, ol {
+    font-family: 'Playfair Display', serif !important;
+}
+
+/* Elementos li sin iconos */
+li:not(:has(i[class*="fa"])) {
+    font-family: 'Playfair Display', serif !important;
+}
+
+/* Elementos li con iconos - solo el texto */
+li:has(i[class*="fa"]) {
+    font-family: 'Playfair Display', serif !important;
+}
+
+/* Tipografía con Playfair Display - Reforzada */
+h1, h2, h3, h4, h5, h6, 
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 600;
+    color: var(--accent-color) !important; /* Negro para todos los encabezados */
+}
+
+/* Reglas específicas extra fuertes para encabezados */
+h1.h3, h1.playfair-title, h1 {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 600 !important;
+}
+
+header h1, header .h1, header .h3, header h2, header h3, header h4, header h5, header h6 {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 700 !important;
+    color: white !important; /* Mantener blanco en el header */
+}
+
+/* Sobrescribir text-primary para que sea negro (excepto en header) */
+.text-primary:not(header .text-primary) {
+    color: var(--accent-color) !important; /* Negro en lugar del azul bootstrap */
+}
+
+/* Card titles específicamente negros */
+.card-title {
+    color: var(--accent-color) !important;
+}
+
+/* Ángulos rectos - Sin bordes redondeados */
+.card, .btn, .form-control, .form-select, .rounded, .rounded-circle,
+.modal-content, .dropdown-menu, .nav-pills .nav-link,
+.alert, .badge, .progress, .toast, .popover, .tooltip-inner {
+    border-radius: 0 !important;
+}
+
+/* Elementos específicos con ángulos rectos */
+.bg-light.rounded, .rounded.shadow, .img-fluid.rounded {
+    border-radius: 0 !important;
+}
+
+/* Botones específicos */
+.btn-outline-primary, .btn-primary, .btn-contact {
+    border-radius: 0 !important;
+}
+
+/* Estilos para Google Maps */
+.map-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.map-container iframe {
+    border-radius: 0 !important;
+    filter: grayscale(20%);
+    transition: filter 0.3s ease;
+}
+
+.map-container:hover iframe {
+    filter: grayscale(0%);
+}
+
+.map-overlay .bg-white {
+    border-radius: 0 !important;
+    border: 2px solid var(--secondary-color);
+}
+
+/* Responsive map */
+@media (max-width: 768px) {
+    .map-container {
+        height: 300px !important;
+    }
+    
+    .map-overlay {
+        display: none !important;
+    }
+}
+
+.display-1, .display-2, .display-3, .display-4, .display-5, .display-6 {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 700;
+}
+
+.lead {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 400;
+    font-style: italic;
+}
+
+/* Header personalizado */
+header {
+    background: linear-gradient(135deg, var(--accent-color), var(--dark-gray)) !important;
+    color: var(--primary-color) !important;
+}
+
+/* Asegurar Playfair Display en todo el header */
+header *, header h1, header h2, header h3, header p, header div {
+    font-family: 'Playfair Display', serif !important;
+}
+
+/* Navegación */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    background-color: var(--primary-color) !important;
+    border-bottom: 2px solid var(--secondary-color);
+}
+
+.navbar *, .navbar-nav *, .nav-link, .navbar-brand {
+    font-family: 'Playfair Display', serif !important;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: var(--accent-color) !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--secondary-color) !important;
+}
+
+/* Botones profesionales - Estilo arquitectónico */
+.btn {
+    font-weight: 500;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    border-width: 2px;
+    padding: 0.75rem 2rem;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--accent-color);
+}
+
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+    transition: left 0.6s ease;
+    z-index: 0;
+}
+
+.btn-primary:hover::before {
+    left: 100%;
+}
+
+.btn-primary:hover {
+    background-color: transparent;
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.btn-outline-primary {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+    background-color: transparent;
+}
+
+.btn-outline-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, var(--secondary-color), transparent);
+    transition: left 0.6s ease;
+    z-index: -1;
+}
+
+.btn-outline-primary:hover::before {
+    left: 100%;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--accent-color);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(244, 208, 63, 0.3);
+}
+
+/* Cards */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Hero section - Eliminado para usar la definición más abajo */
+
+/* Proyectos */
+.project-item {
+    transition: all 0.3s ease;
+}
+
+.project-item:hover {
+    transform: scale(1.02);
+}
+
+/* Formularios */
+.form-control:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 0.2rem rgba(244, 208, 63, 0.25);
+}
+
+.form-control {
+    border-color: #ddd;
+}
+
+.form-control:focus {
+    border-color: var(--secondary-color);
+}
+
+/* Acordeón */
+.accordion-button:not(.collapsed) {
+    background-color: var(--gold-light);
+    color: var(--accent-color);
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.25rem rgba(244, 208, 63, 0.25);
+}
+
+.accordion-button {
+    color: var(--accent-color);
+}
+
+/* Iconos */
+.text-primary {
+    color: var(--secondary-color) !important;
+}
+
+.text-success {
+    color: var(--secondary-color) !important;
+}
+
+.text-muted {
+    color: #666 !important;
+}
+
+/* Utilidades */
+.bg-light-custom {
+    background-color: var(--light-gray) !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .display-4 {
+        font-size: 2rem;
+    }
+    
+    .hero-section {
+        padding: 2rem 0;
+    }
+    
+    .card-img-top {
+        height: 200px !important;
+    }
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* Estilos para el footer (si se agrega) */
+footer {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+footer a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--primary-color);
+}
+
+/* Estilos adicionales para la nueva paleta */
+.bg-primary {
+    background-color: var(--secondary-color) !important;
+    color: var(--accent-color) !important;
+}
+
+.bg-dark {
+    background-color: var(--accent-color) !important;
+    color: var(--primary-color) !important;
+}
+
+.card-header.bg-primary {
+    background-color: var(--secondary-color) !important;
+    color: var(--accent-color) !important;
+}
+
+.card-header.bg-white {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+
+.card-header.bg-dark {
+    background-color: var(--accent-color) !important;
+    color: var(--primary-color) !important;
+}
+
+/* Efectos hover para cards */
+.card:hover .card-title {
+    color: var(--secondary-color);
+}
+
+/* Bordes dorados */
+.border-gold {
+    border-color: var(--secondary-color) !important;
+}
+
+/* Texto dorado */
+.text-gold {
+    color: var(--secondary-color) !important;
+}
+
+/* Fondo con degradado elegante */
+.bg-gradient-elegant {
+    background: linear-gradient(135deg, var(--cream) 0%, var(--light-beige) 50%, var(--cream) 100%);
+}
+
+/* Separadores elegantes */
+.divider-gold {
+    height: 2px;
+    background: linear-gradient(to right, transparent, var(--secondary-color), transparent);
+    margin: 2rem 0;
+}
+
+/* Botones con efecto dorado */
+.btn-gold {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--accent-color);
+    font-weight: 600;
+}
+
+.btn-gold:hover {
+    background-color: var(--gold-dark);
+    border-color: var(--gold-dark);
+    color: var(--primary-color);
+}
+
+/* Estilos específicos para Playfair Display */
+.playfair-title {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px;
+}
+
+/* Regla extra específica para el título en el header */
+header .playfair-title, .playfair-title.h3, h1.playfair-title {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 700 !important;
+    letter-spacing: 2px !important;
+}
+
+/* Regla súper específica para el título principal */
+.zoffoli-main-title, h1.zoffoli-main-title, header .zoffoli-main-title {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 700 !important;
+    letter-spacing: 2px !important;
+    color: white !important;
+    font-size: 1.75rem !important;
+}
+
+.playfair-subtitle {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.playfair-elegant {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Navegación con Playfair Display */
+.nav-link {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* Botones con Playfair Display */
+.btn {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* Cards con Playfair Display */
+.card-title {
+    font-family: 'Playfair Display', serif !important;
+    font-weight: 600;
+}
+
+.card-title i {
+    font-family: "Font Awesome 6 Free" !important;
+    margin-right: 0.5rem;
+}
+
+.card-text {
+    font-family: 'Playfair Display', serif !important;
+}
+
+/* Formularios con Playfair Display */
+.form-control, .form-select, .form-label, .form-text,
+input, textarea, select, label {
+    font-family: 'Playfair Display', serif !important;
+}
+
+/* Modales con Playfair Display */
+.modal-title, .modal-body, .modal-header, .modal-footer {
+    font-family: 'Playfair Display', serif !important;
+}
+
+/* Estilos para listas con iconos */
+.list-unstyled li {
+    font-family: 'Playfair Display', serif !important;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.list-unstyled li i {
+    font-family: "Font Awesome 6 Free" !important;
+    margin-right: 0.5rem;
+    flex-shrink: 0;
+}
+
+/* Estilos específicos para el logo FSZ */
+.logo-container {
+    transition: transform 0.3s ease;
+}
+
+.logo-container:hover {
+    transform: scale(1.05);
+}
+
+.logo-container img {
+    border: 2px solid var(--secondary-color);
+    transition: border-color 0.3s ease;
+}
+
+.logo-container:hover img {
+    border-color: var(--primary-color);
+}
+
+/* Secciones minimalistas */
+
+.section-beige {
+    background-color: var(--light-beige);
+}
+
+/* Bordes con colores del logo */
+.border-fsz-gold {
+    border-color: var(--secondary-color) !important;
+}
+
+.border-fsz-beige {
+    border-color: var(--light-beige) !important;
+}
+
+/* Texto con colores del logo */
+.text-fsz-gold {
+    color: var(--secondary-color) !important;
+}
+
+.text-fsz-beige {
+    color: var(--light-beige) !important;
+}
+
+/* Hero section elegante y sobrio */
+.hero-section {
+    background-color: #FEFEFE;
+    border: 1px solid #E5E5E5;
+    color: var(--accent-color);
+    position: relative;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--secondary-color), transparent);
+}
+
+/* Cards con efectos de los colores del logo */
+.card-fsz {
+    border: 1px solid var(--light-beige);
+    background-color: var(--cream);
+}
+
+.card-fsz:hover {
+    border-color: var(--secondary-color);
+    box-shadow: 0 8px 25px rgba(244, 208, 63, 0.15);
+}
+
+/* Dorado más vibrante para elementos destacados */
+.gold-vibrant {
+    color: #F7DC6F !important; /* Oro claro y brillante */
+}
+
+.bg-gold-vibrant {
+    background-color: #F7DC6F !important;
+    color: #000000 !important;
+}
+
+/* Efectos de brillo dorado */
+.gold-glow {
+    text-shadow: 0 0 10px rgba(247, 220, 111, 0.6);
+}
+
+.gold-border {
+    border: 2px solid var(--secondary-color) !important;
+}
+
+/* Hover con dorado más intenso */
+.btn:hover, .nav-link:hover {
+    color: #F7DC6F !important;
+    transition: color 0.3s ease;
+}
+
+/* Dorado extra claro para coincidir con el logo */
+.gold-logo-match {
+    color: #F9E79F !important; /* Dorado muy claro como el logo */
+}
+
+.bg-gold-logo-match {
+    background-color: #F9E79F !important;
+}
+
+/* Efectos especiales para elementos dorados */
+.text-fsz-gold {
+    color: var(--secondary-color) !important;
+    font-weight: 500;
+}
+
+/* Iconos dorados más claros */
+.fas, .fab {
+    color: var(--secondary-color);
+}
+
+/* Botones dorados mejorados */
+.btn-gold {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--accent-color);
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(244, 208, 63, 0.3);
+}
+
+.btn-gold:hover {
+    background-color: #F7DC6F;
+    border-color: #F7DC6F;
+    color: var(--accent-color);
+    box-shadow: 0 4px 12px rgba(247, 220, 111, 0.4);
+}
+
+/* Botón profesional para arquitectura */
+.btn-outline-dark {
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-outline-dark::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, var(--secondary-color), transparent);
+    transition: left 0.6s ease;
+    z-index: -1;
+}
+
+.btn-outline-dark:hover::before {
+    left: 100%;
+}
+
+.btn-outline-dark:hover {
+    background-color: var(--accent-color);
+    border-color: var(--secondary-color);
+    color: var(--secondary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Botones de filtro profesionales */
+.btn-group .btn {
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    padding: 0.5rem 1.5rem;
+    border-width: 1px;
+}
+
+.btn-group .btn.active {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--accent-color);
+    box-shadow: 0 2px 8px rgba(244, 208, 63, 0.3);
+}
+
+/* Estilos para cards más profesionales */
+.card {
+    border: none;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.card-title {
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    color: var(--accent-color);
+}
+
+.card-text {
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Subtítulos con dorado sutil */
+h2, h3, .card-title {
+    color: var(--secondary-color);
+}
+
+/* Filtros de proyectos */
+.btn-group .btn-outline-dark {
+    color: #000 !important;
+    border-color: #000 !important;
+    background-color: transparent !important;
+}
+
+.btn-group .btn-outline-dark:hover {
+    background-color: #000 !important;
+    color: #fff !important;
+    border-color: #000 !important;
+}
+
+.btn-group .btn-outline-dark.active {
+    background-color: #000 !important;
+    color: #fff !important;
+    border-color: #000 !important;
+}
+
+/* Botones de contacto con fondo blanco - sin borde grueso */
+.btn-contact {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border: 1px solid #ccc !important;
+    transition: all 0.3s ease;
+}
+
+.btn-contact:hover {
+    background-color: #f8f8f8 !important;
+    color: #000000 !important;
+    border-color: #999 !important;
+}
+
+/* Bordes consistentes con el estilo de la hero section */
+.card {
+    border: 1px solid var(--secondary-color);
+}
+
+.card-header {
+    border-bottom: 1px solid var(--secondary-color);
+}
+
+.form-control, .form-select {
+    border: 1px solid var(--secondary-color);
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 0.2rem rgba(244, 208, 63, 0.1);
+}
+
+/* Bordes para elementos adicionales */
+.accordion-item {
+    border: 1px solid var(--secondary-color) !important;
+}
+
+.btn-group .btn {
+    border: 1px solid var(--secondary-color) !important;
+}
+
+.modal-content {
+    border: 1px solid var(--secondary-color);
+}
+
+.service-card {
+    border: 1px solid var(--secondary-color) !important;
+}
+
+.project-item .card {
+    border: 1px solid var(--secondary-color);
+}
+
+/* Animaciones para filtros de proyectos */
+.project-item {
+    transition: all 0.3s ease;
+}
+
+.fade-in {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Iconos de servicios minimalistas */
+.service-card {
+    border: 1px solid #e5e5e5;
+    transition: all 0.4s ease;
+    background: #ffffff;
+}
+
+.service-card:hover {
+    border-color: #ccc;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.service-icon-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.service-icon {
+    width: 80px;
+    height: 80px;
+    border: 2px solid #333;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    transition: all 0.4s ease;
+}
+
+.service-icon i {
+    font-size: 1.8rem;
+    color: #333;
+    transition: all 0.4s ease;
+}
+
+.service-card:hover .service-icon {
+    background: #f8f8f8;
+    transform: scale(1.05);
+}
+
+.service-card:hover .service-icon i {
+    color: #000;
+}

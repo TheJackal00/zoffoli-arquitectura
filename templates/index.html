@@ -1,0 +1,30 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Inicio - Zoffoli Arquitectura
+{% endblock %}
+
+{% block main %}
+    <!-- Hero Section -->
+    <div class="hero-section py-5 mb-5" style="background-color: #ffffff;">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-3 playfair-title">Transformamos espacios, creamos experiencias</h1>
+                    <p class="lead mb-4 playfair-subtitle">Somos una firma de arquitectura especializada en diseño residencial y comercial. Convertimos tus ideas en realidad con soluciones innovadoras y funcionales.</p>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <video class="img-fluid shadow mb-4" style="max-width: 400px; width: 100%;" controls autoplay muted loop>
+                        <source src="/static/¿Quieres renovar tu hogar pero no sabes por dónde empezar ¡Nosotras te ayudamos! 📐Aquí algunos .mp4" type="video/mp4">
+                        Tu navegador no soporta el elemento de video.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Llamada a la acción -->
+    <div class="text-center">
+        <a href="/contacto" class="btn btn-contact px-5 py-3" style="font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 0.9rem;">Contacto</a>
+    </div>
+{% endblock %}

@@ -1,0 +1,186 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Proyectos - Zoffoli Arquitectura
+{% endblock %}
+
+{% block main %}
+    <div class="container">
+        <h1 class="text-center mb-5">Proyectos</h1>
+        <!-- Filtros de Proyectos -->
+        <div class="text-center mb-5">
+            <div class="btn-group" role="group">
+                <button type="button" class="btn btn-outline-dark active" data-filter="all" style="color: #000; border-color: #000;">Todos</button>
+                <button type="button" class="btn btn-outline-dark" data-filter="residencial" style="color: #000; border-color: #000;">Residencial</button>
+                <button type="button" class="btn btn-outline-dark" data-filter="comercial" style="color: #000; border-color: #000;">Comercial</button>
+                <button type="button" class="btn btn-outline-dark" data-filter="remodelacion" style="color: #000; border-color: #000;">Remodelaciones</button>
+            </div>
+        </div>
+
+        <!-- Grid de Proyectos -->
+        <div class="row g-4">
+            <!-- Proyecto 1: Baño Casa Berna -->
+            <div class="col-lg-6 col-md-12 project-item" data-category="residencial">
+                <div class="card h-100 shadow-sm">
+                    <img src="/static/Baño Casa Berna en Lo Barnechea.Un espacio que irradia elegancia y tranquilidad. Todos los mater.jpg" 
+                         class="card-img-top" alt="Baño Casa Berna en Lo Barnechea" 
+                         style="height: 300px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Baño Casa Berna - Lo Barnechea</h5>
+                        <p class="card-text">Un espacio que irradia elegancia y tranquilidad. Diseño contemporáneo con materiales de alta calidad que crean una atmósfera de spa privado.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Proyecto 2: Walking Closet -->
+            <div class="col-lg-6 col-md-12 project-item" data-category="remodelacion">
+                <div class="card h-100 shadow-sm">
+                    <img src="/static/Walking closet.jpg" 
+                         class="card-img-top" alt="Walking Closet + Zapatera" 
+                         style="height: 300px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Walking Closet + Zapatera</h5>
+                        <p class="card-text">Transformación completa de un espacio de almacenamiento. Diseño funcional y estético que maximiza el aprovechamiento del espacio disponible.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Proyecto 3: Techo Terraza Las Pircas -->
+            <div class="col-lg-6 col-md-12 project-item" data-category="residencial">
+                <div class="card h-100 shadow-sm">
+                    <img src="/static/Pʀᴏʏᴇᴄᴛᴏ ᴛᴇᴄʜᴏ ᴛᴇʀʀᴀᴢᴀ ʟᴀꜱ ᴘɪʀᴄᴀꜱ!¡Primera opción de diseño!..Servicio de terrazas + Render Basi.jpg" 
+                         class="card-img-top" alt="Proyecto Techo Terraza Las Pircas" 
+                         style="height: 300px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Techo Terraza Las Pircas</h5>
+                        <p class="card-text">Primera opción de diseño para una terraza moderna. Render arquitectónico que muestra la integración perfecta entre funcionalidad y estética exterior.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Proyecto 4: Transformación Cocina -->
+            <div class="col-lg-6 col-md-12 project-item" data-category="remodelacion">
+                <div class="card h-100 shadow-sm">
+                    <img src="/static/TRANSFORMACIÓN TOTAL- Antes y Después Renovamos por completo esta cocina para darle un diseño.jpg" 
+                         class="card-img-top" alt="Transformación Total de Cocina" 
+                         style="height: 300px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Transformación Total - Cocina</h5>
+                        <p class="card-text">Renovación completa de cocina con un diseño moderno y funcional. Antes y después que muestra una transformación espectacular del espacio.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Llamada a la acción -->
+        <div class="text-center mt-5">
+            <a href="/contacto" class="btn btn-contact px-5 py-3" style="font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 0.9rem;">Contacto</a>
+        </div>
+    </div>
+
+    <!-- Modales para detalles de proyectos -->
+    <!-- Modal Proyecto 1 -->
+    <div class="modal fade" id="proyecto1Modal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Baño Casa Berna - Lo Barnechea</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="/static/Baño Casa Berna en Lo Barnechea.Un espacio que irradia elegancia y tranquilidad. Todos los mater.jpg" 
+                         class="img-fluid mb-3" alt="Baño Casa Berna">
+                    <p><strong>Tipo de Proyecto:</strong> Residencial - Baño Principal</p>
+                    <p><strong>Ubicación:</strong> Lo Barnechea, Santiago</p>
+                    <p><strong>Descripción:</strong> Un espacio que combina elegancia y funcionalidad, utilizando materiales premium y un diseño que maximiza la sensación de amplitud y tranquilidad.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Proyecto 2 -->
+    <div class="modal fade" id="proyecto2Modal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Walking Closet + Zapatera</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="/static/Proyecto Walking Closet + Zapatera Gracias a @exhibe.cl por el trabajo #beforeandafter #antesyde.jpg" 
+                         class="img-fluid mb-3" alt="Walking Closet">
+                    <p><strong>Tipo de Proyecto:</strong> Remodelación de Interiores</p>
+                    <p><strong>Descripción:</strong> Diseño y construcción de un walking closet con zapatera integrada, optimizando el espacio de almacenamiento con soluciones inteligentes y acabados de calidad.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Proyecto 3 -->
+    <div class="modal fade" id="proyecto3Modal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Techo Terraza Las Pircas</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="/static/Pʀᴏʏᴇᴄᴛᴏ ᴛᴇᴄʜᴏ ᴛᴇʀʀᴀᴢᴀ ʟᴀꜱ ᴘɪʀᴄᴀꜱ!¡Primera opción de diseño!..Servicio de terrazas + Render Basi.jpg" 
+                         class="img-fluid mb-3" alt="Techo Terraza">
+                    <p><strong>Tipo de Proyecto:</strong> Residencial - Terraza</p>
+                    <p><strong>Ubicación:</strong> Las Pircas</p>
+                    <p><strong>Descripción:</strong> Diseño de techo para terraza que combina protección y estética, creando un espacio exterior funcional y atractivo para el disfrute familiar.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Proyecto 4 -->
+    <div class="modal fade" id="proyecto4Modal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Transformación Total - Cocina</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="/static/TRANSFORMACIÓN TOTAL- Antes y Después Renovamos por completo esta cocina para darle un diseño.jpg" 
+                         class="img-fluid mb-3" alt="Transformación Cocina">
+                    <p><strong>Tipo de Proyecto:</strong> Remodelación Completa</p>
+                    <p><strong>Descripción:</strong> Renovación integral de cocina, transformando completamente el espacio con un diseño moderno, funcional y eficiente que mejora la experiencia culinaria.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Funcionalidad de filtros de proyectos
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('[data-filter]');
+            const projectItems = document.querySelectorAll('.project-item');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const filterValue = this.getAttribute('data-filter');
+                    
+                    // Remover clase active de todos los botones
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    
+                    // Agregar clase active al botón clickeado
+                    this.classList.add('active');
+                    
+                    // Filtrar proyectos
+                    projectItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.style.display = 'block';
+                            item.classList.add('fade-in');
+                        } else {
+                            item.style.display = 'none';  
+                            item.classList.remove('fade-in');
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+{% endblock %}

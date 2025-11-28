@@ -1,0 +1,90 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Servicios - Zoffoli Arquitectura
+{% endblock %}
+
+{% block main %}
+    <div class="container">
+        <h1 class="text-center mb-5 playfair-title">Servicios</h1>
+        
+        <div class="row g-4 mb-5">
+            <!-- Arquitectura Residencial -->
+            <div class="col-lg-6">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title text-primary">
+                            <i class="fas fa-home me-2"></i>Arquitectura Residencial
+                        </h3>
+                        <p class="card-text">Diseñamos hogares únicos que combinan funcionalidad, estética y sostenibilidad.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Diseño de casas unifamiliares</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Ampliaciones y remodelaciones</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Diseño de interiores</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Paisajismo y exteriores</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Arquitectura Comercial -->
+            <div class="col-lg-6">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title text-primary">
+                            <i class="fas fa-building me-2"></i>Arquitectura Comercial
+                        </h3>
+                        <p class="card-text">Espacios comerciales que maximizan la funcionalidad y atraen clientes.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Oficinas corporativas</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Locales comerciales</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Restaurantes y cafeterías</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Showrooms y espacios de exhibición</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Remodelaciones -->
+            <div class="col-lg-6">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title text-primary">
+                            <i class="fas fa-tools me-2"></i>Remodelaciones
+                        </h3>
+                        <p class="card-text">Transformamos espacios existentes con soluciones creativas e innovadoras.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Renovación completa de espacios</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Actualización de cocinas y baños</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Optimización de distribución</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Mejoras estructurales</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Renderizado 3D -->
+            <div class="col-lg-6">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title text-primary">
+                            <i class="fas fa-cube me-2"></i>Renderizado 3D y Visualización
+                        </h3>
+                        <p class="card-text">Visualiza tu proyecto antes de construirlo con nuestros renders fotorrealistas.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Renders exteriores e interiores</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Recorridos virtuales</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Animaciones 3D</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Planos técnicos detallados</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Llamada a la acción -->
+        <div class="text-center">
+            <a href="/contacto" class="btn btn-contact px-5 py-3" style="font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 0.9rem;">Contacto</a>
+        </div>
+    </div>
+{% endblock %}

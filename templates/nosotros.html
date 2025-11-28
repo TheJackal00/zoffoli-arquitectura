@@ -1,0 +1,118 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Nosotros - Zoffoli Arquitectura
+{% endblock %}
+
+{% block main %}
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-6">
+                <h1 class="display-5 fw-bold mb-4">Sobre Zoffoli Arquitectura</h1>
+                <p class="lead">Somos una firma de arquitectura comprometida con la excelencia en el diseño y la construcción, creando espacios que mejoran la calidad de vida de nuestros clientes.</p>
+                <p>Con años de experiencia en el sector, nos especializamos en arquitectura residencial y comercial, siempre buscando soluciones innovadoras que combinen funcionalidad, estética y sostenibilidad.</p>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="/static/logo-fsz.jpg" alt="Zoffoli Arquitectura" class="img-fluid shadow mb-3" style="max-width: 250px;">
+                <div class="mt-3">
+                    <h4 class="text-fsz-gold">Zoffoli Arquitectura</h4>
+                    <p class="text-muted">Excelencia en diseño desde nuestros inicios</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Misión, Visión, Valores -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body">
+                        <h4 class="card-title">Misión</h4>
+                        <p class="card-text">Diseñar y construir espacios arquitectónicos que superen las expectativas de nuestros clientes, integrando funcionalidad, belleza y sostenibilidad en cada proyecto.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body">
+                        <h4 class="card-title">Visión</h4>
+                        <p class="card-text">Ser reconocidos como la firma de arquitectura líder en innovación y calidad, transformando espacios y mejorando la vida de las personas a través del diseño.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body">
+                        <h4 class="card-title">Valores</h4>
+                        <p class="card-text">Excelencia, innovación, sostenibilidad, transparencia y compromiso con nuestros clientes son los pilares que guían cada uno de nuestros proyectos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Equipo -->
+        <div class="mb-5">
+            <h2 class="text-center mb-4">Nuestro Equipo</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card text-center">
+                        <img src="/static/team-member-1.jpg" class="card-img-top" alt="Arquitecto Principal" style="height: 300px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Arq. [Nombre]</h5>
+                            <p class="card-text text-muted">Arquitecto Principal</p>
+                            <p class="card-text">Especialista en arquitectura residencial con más de 15 años de experiencia en diseño y construcción de proyectos únicos.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card text-center">
+                        <img src="/static/team-member-2.jpg" class="card-img-top" alt="Diseñador Interior" style="height: 300px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Dis. [Nombre]</h5>
+                            <p class="card-text text-muted">Diseñador de Interiores</p>
+                            <p class="card-text">Experto en crear ambientes únicos que reflejan la personalidad y necesidades de cada cliente.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card text-center">
+                        <img src="/static/team-member-3.jpg" class="card-img-top" alt="Ingeniero" style="height: 300px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Ing. [Nombre]</h5>
+                            <p class="card-text text-muted">Ingeniero Estructural</p>
+                            <p class="card-text">Especialista en estructuras innovadoras y sostenibles, garantizando la seguridad y durabilidad de cada proyecto.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Logros y Certificaciones -->
+        <div class="bg-light p-5 mb-5">
+            <h2 class="text-center mb-4" style="color: var(--secondary-color) !important;">Logros y Certificaciones</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <h5>Premios y Reconocimientos</h5>
+                    <ul class="list-unstyled">
+                        <li>• Premio Nacional de Arquitectura Sostenible 2023</li>
+                        <li>• Reconocimiento a la Excelencia en Diseño Residencial</li>
+                        <li>• Certificación LEED Gold en proyectos comerciales</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Certificaciones Profesionales</h5>
+                    <ul class="list-unstyled">
+                        <li>• Colegio de Arquitectos de Chile</li>
+                        <li>• Certificación en Construcción Sostenible</li>
+                        <li>• Especialización en BIM (Building Information Modeling)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Llamada a la acción -->
+        <div class="text-center">
+            <a href="/contacto" class="btn btn-contact px-5 py-3" style="font-weight: 500; letter-spacing: 1px; text-transform: uppercase; font-size: 0.9rem;">Contacto</a>
+        </div>
+    </div>
+{% endblock %}
